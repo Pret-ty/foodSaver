@@ -1,0 +1,25 @@
+# Django and Python
+*.pyc
+__pycache__/
+.env
+.env.*
+*.sqlite3
+db.sqlite3
+/media/
+/staticfiles/
+
+# Virtualenv
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+*.pem
+*.key
+secrets/
+
+# macOS
+.DS_Store

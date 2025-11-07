@@ -1,0 +1,11 @@
+Django>=5.1
+djangorestframework
+djangorestframework-simplejwt
+qrcode[pil]
+Pillow
+django-cors-headers
+firebase-admin
+drf-spectacular
+apns2
+openai
+python-dotenv
